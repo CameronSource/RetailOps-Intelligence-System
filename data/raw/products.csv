@@ -1,0 +1,25 @@
+product_id,product_name,category_id,unit_cost,unit_price,launch_date,product_status
+1,NovaBook Air,1,812.13,1209.78,2021-06-10,Active
+2,NovaBook Pro,1,228.62,422.6,2024-03-01,Active
+3,NovaBook Studio,1,478.19,623.82,2023-12-16,Active
+4,NovaBook Enterprise,1,80.52,105.95,2018-10-14,Active
+5,VisionView 24,2,579.6,999.96,2020-09-09,Active
+6,VisionView 27,2,403.06,519.19,2022-08-14,Active
+7,VisionView UltraWide,2,368.19,680.3,2025-05-13,Active
+8,VisionView 4K,2,495.04,907.23,2023-03-03,Active
+9,NetLink Router,3,780.27,980.71,2024-12-15,Active
+10,NetLink Switch,3,659.82,1094.66,2024-09-01,Active
+11,NetLink Mesh,3,501.79,707.58,2023-10-04,Active
+12,NetLink Firewall,3,591.23,778.61,2021-10-11,Active
+13,KeyPro Keyboard,4,413.9,630.05,2025-02-25,Active
+14,ClickPro Mouse,4,860.28,1527.44,2023-05-14,Active
+15,DockPro Station,4,266.51,413.19,2019-03-31,Active
+16,ChargePro Hub,4,193.64,348.08,2023-06-04,Active
+17,PrintStation Pro,5,788.65,1127.03,2024-05-03,Active
+18,ScanStation Plus,5,589.5,952.26,2021-12-18,Active
+19,OfficeHub Mini,5,171.44,292.74,2022-04-18,Active
+20,ConferenceCam HD,5,503.87,865.23,2019-06-01,Active
+21,Legacy Printer 200,6,496.1,620.3,2020-10-04,Discontinued
+22,Legacy Dock 100,6,318.77,402.19,2024-05-31,Discontinued
+23,Legacy Monitor 17,6,839.02,1491.14,2023-12-23,Discontinued
+24,Legacy Router Basic,6,755.23,1083.39,2022-01-22,Discontinued

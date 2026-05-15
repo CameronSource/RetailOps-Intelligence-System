@@ -1,0 +1,5 @@
+region_id,region_name,country_group,seasonal_pattern
+1,North America,USA & Canada,Strong Holiday Sales
+2,Europe,EU Region,Stable Enterprise Demand
+3,Asia Pacific,APAC Region,High Technology Demand
+4,South America,LATAM Region,Volatile Seasonal Demand
